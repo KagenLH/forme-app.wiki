@@ -29,6 +29,6 @@
       * So that I can take necessary action for users who submitted the form first.
 
 - As a logged in user that has created a form and shared it, I want to be able to delete submissions from other users (logged in or logged out).
- * When I’m on the ` /submitted-forms`, or `/submitted-forms/:id` page:
- - I can delete any submission from the list
-* And delete any submission from a specific submission page
+  * When I’m on the ` /submitted-forms`, or `/submitted-forms/:id` page:
+    - I can delete any submission from the list
+    * And delete any submission from a specific submission page
