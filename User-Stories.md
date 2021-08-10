@@ -21,3 +21,14 @@
   - When I'm on the [my form] page:
       - I can click a button to generate a link that I can share with registered and unregistered users
           - so they can fill out my form and submit the requested information
+
+# Display Results
+- As a logged in user that has created a form and shared it, I want to be able to view submissions from other users (logged in or logged out).
+* When I’m on the `/submitted-forms ` page:
+- I can view the oldest submission at the top of the list
+* So that I can take necessary action for users who submitted the form first.
+
+- As a logged in user that has created a form and shared it, I want to be able to delete submissions from other users (logged in or logged out).
+* When I’m on the ` /submitted-forms`, or `/submitted-forms/:id` page:
+- I can delete any submission from the list
+* And delete any submission from a specific submission page
