@@ -1,3 +1,19 @@
+# Build Forms
+
+### Create Custom Forms
+* As a logged in user, when on the home page, I would like to be able to navigate directly to a `/forms/create` page to begin constructing my own custom form.
+	* On the `/forms/create` page, I can add, remove, and customize form elements to my liking so that I can create the form that I need.
+		* When I'm satisfied with the form that I have created, I would like to be able to click a "Create Form" button so that my finished form can be saved and published.
+### View Created Forms
+* As a logged in user that has created a form, I would like to be able to navigate to a `/forms` page so that I can see an overview of the various forms that I have published.
+	* From the `/forms` page, I want to be able to click on one of my published forms for more detailed information about that form including form result data, and a link to a `/users/forms/<form-name>` so I can see a preview of what my form looks like to users filling it out.
+### Edit Created Forms
+* As a logged in user that has created a form and is on the `/forms` page, I want to be able to click on one of my forms from the overview so that it will take me to a `/build/<form-id>` page so that I can edit my form.
+	* When the `/build/<form-id>` page loads, I want all of the currently existing data about the form to load in automatically, so that I can only make changes to what I have already done.
+		* When I'm done making my changes to the form, I want to be able to click on a "Save Form" button so that I can republish my changed form.
+### Delete Created Forms
+* As a logged in user that has created a form and is on the `/users/forms/<form-name>` page, I want there to be a button located on the page for me to delete my form so that I can remove it if I no longer have use for it.
+	* When I delete one of my forms, I want all of the associated data that was collected from that form to be automatically deleted. 
 # Build various question types
 ### Create form elements
 * As a logged in user, when I'm on the '/build-new-form' page:
